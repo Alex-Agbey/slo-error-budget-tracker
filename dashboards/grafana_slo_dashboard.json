@@ -1,0 +1,7 @@
+{
+  "editable": true,
+  "id": null,
+  "title": "Service SLO & Error Budget Dashboard",
+  "tags": ["production", "sre", "prometheus"],
+  "version": 1
+}
